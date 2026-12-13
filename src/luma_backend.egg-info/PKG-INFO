@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: luma-backend
+Version: 2.0.0
+Summary: Luma Phase 2: Cloud AI agent and global backend services
+Requires-Python: >=3.10
+Requires-Dist: fastapi
+Requires-Dist: uvicorn[standard]
+Requires-Dist: httpx
+Requires-Dist: pydantic>=2
+Requires-Dist: pydantic-settings
+Requires-Dist: python-multipart
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-asyncio; extra == "dev"
+Requires-Dist: python-dotenv; extra == "dev"
+Requires-Dist: locust; extra == "dev"
