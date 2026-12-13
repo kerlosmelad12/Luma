@@ -3,19 +3,18 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "luma-backend"
-version = "2.0.0"
+name = "Luma"
+version = "1.0.0"
 description = "Luma Phase 2: Cloud AI agent and global backend services"
 requires-python = ">=3.10"
 dependencies = [
   "fastapi",
-  "uvicorn[standard]",          
+  "uvicorn[standard]",
   "httpx",
   "pydantic>=2",
-  "pydantic-settings",        
-  "python-multipart",          
-
-
+  "pydantic-settings",
+  "python-multipart",
+  "firebase-admin>=7.8.0",
 ]
 
 [project.optional-dependencies]
